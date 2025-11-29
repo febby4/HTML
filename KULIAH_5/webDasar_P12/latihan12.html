@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Belajar Javascript Dasar</title>
+    </head>
+
+    <body>
+        <!--1. menampilkan teks ke layar-->
+        <script>
+            document.write("Hallo Dunia! <br>");
+        </script>
+        <hr style="border: 1px solid pink;">
+
+        <!--2. membuat alert pop-up-->
+        <script>
+            alert("Selamat datang di website");
+        </script>
+
+        <!--3.  mengubah isi elemen HTML-->
+        <h2 id="judul">Judul Lama</h2>
+        <script>
+            document.getElementById("judul").innerHTML = 'Belajar Javascript itu Seru!';
+        </script>
+        <hr style="border: 1px solid pink;">
+
+        <!--4. membuat interaksi dengan tombol-->
+        <button onclick="alert('Tombol ditekan')">Klik Saya</button>
+
+        <!-- 5. Menghitung dengan variabel -->
+        <script>
+            let a = 5;
+            let b = 3;
+            let hasil = a + b;
+            console.log("Hasil penjumlahan: " + hasil);
+        </script>
+        <hr style="border: 1px solid pink;">
+    </body>
+</html>

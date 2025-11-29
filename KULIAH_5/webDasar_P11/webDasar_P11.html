@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pertemuan11</title>
+    <style>
+        body {
+            background-color: bisque;
+        }
+
+        /* ID untuk judul */
+        #judul {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Class untuk rata tengah */
+        .center {
+            text-align: center;
+        }
+
+        /* Class untuk garis */
+        .garis {
+            border: 3px solid blue;
+        }
+
+        /* Class tombol */
+        .btn-simpan {
+            background-color: green;
+            color: white;
+            padding: 5px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-batal {
+            background-color: red;
+            color: white;
+            padding: 5px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <img src="unindra.png" width="60" height="60" align="left">
+
+    <header>
+        <h2 id="judul">
+            UNIVERSITAS INDRAPRASTA PGRI <br>
+            (UNINDRA)
+        </h2>
+    </header>
+    <hr class="garis">
+
+    <h3 class="center">
+        BIODATA MAHASISWA
+    </h3>
+
+    <form action="#" method="post">
+        <table cellpadding="5" cellspacing="0">
+            <tr>
+                <td><label for="nama">NAMA</label></td>
+                <td>:</td>
+                <td><input type="text" name="nama" id="nama" placeholder="Nama Lengkap" required></td>
+            </tr>
+            <tr>
+                <td><label for="alamat">ALAMAT</label></td>
+                <td>:</td>
+                <td><textarea name="alamat" id="alamat" rows="3" cols="40" placeholder="Alamat Lengkap" required></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="ttl">TANGGAL LAHIR</label></td>
+                <td>:</td>
+                <td><input type="date" id="ttl" name="ttl" required></td>
+            </tr>
+            <tr>
+                <td><label for="telp">TELP</label></td>
+                <td>:</td>
+                <td><input type="tel" id="telp" name="telp" placeholder="+62" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">EMAIL</label></td>
+                <td>:</td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td colspan="3" class="center">
+                    <button type="submit" class="btn-simpan">SIMPAN</button>
+                    <button type="reset" class="btn-batal">BATAL</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

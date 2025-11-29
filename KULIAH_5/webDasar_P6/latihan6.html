@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Latsol6</title>
+    </head>
+
+    <body>
+        <hr style="border: 1px solid;">
+        <img src="unindra.png" width="100" height="100" align="left">
+
+        <header>
+            <h1 style="text-align: center;">
+                PERPUSTAKAAN <br>
+                Universitas Indraprasta PGRI
+            </h1>
+        </header>
+        <hr style="border: 2px solid;">
+        
+        <h3 align="center">Formulir Registrasi Anggota</h3>
+
+        <form action="#" method="post">
+            <h5>Isikan Data Diri Anda:</h5>
+
+            <table cellpadding="5" cellspacing="0">
+                <tr>
+                    <td>
+                        <label for="nama">NAMA</label> 
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="text" name="nama" id="nama" 
+                        placeholder="Nama Lengkap" required> 
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="jk">Jenis Kelamin</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="L" id="jk">Laki - laki 
+                        <input type="radio" name="P" id="jk">Perempuan
+                    
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="ttl">Tempat, Tgl</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="text" id="ttl" name="ttl" placeholder="Tempat,Ttl" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="npm">NPM</label>
+                        <td>:</td>
+                        <td>
+                            <input type="tel" id="npm" name="npm" placeholder="Masukkan NPM anda" required>
+                        </td>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="fk">Fakultas</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="A" id="fk">FTMIPA
+                        <input type="radio" name="B" id="fk">FIPPS
+                        <input type="radio" name="C" id="fk">FBS
+                        <input type="radio" name="D" id="fk">PASCASARJANA
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="ps">Program Studi</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <select name="selectin" size="1">
+                            <option selected>Informatika</option>
+                            <option>Industri</option>
+                            <option>Arsitektur</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="kb">Kategori Buku</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Pendidikan <br>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Ilmu Sosial <br>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Ilmu Alam <br>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Agama <br>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Budaya <br>
+                        <input
+                            nama = "kb" type="checkbox" 
+                            value="ceklis disini"> Matematika & Sains <br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="30" style="text-align: center;">
+                        <button style="background-color: green;" type="submit">Daftar</button>
+                        <button style="background-color: red;" type="reset">Selesai</button>
+                    </td>
+                </tr>
+            </table>
+
+            <hr style="border: 1px solid;">
+        </form>
+    </body>
+</html>
